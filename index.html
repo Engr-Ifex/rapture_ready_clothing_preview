@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Rapture Ready Clothing · Catalogue (Preview)</title><style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:radial-gradient(circle at 50% 30%,#4a1440,#1c0618 75%);color:#fbf4e6;font-family:Georgia,'Times New Roman',serif;overflow:hidden;-webkit-tap-highlight-color:transparent}
+#stage{position:fixed;inset:0 0 62px 0;display:flex;align-items:center;justify-content:center}
+#book{width:100%;height:100%}
+.page{background:#2a0a24;container-type:inline-size;overflow:hidden;position:relative}
+.page img{display:block;width:100%;height:100%;object-fit:fill;user-select:none;-webkit-user-drag:none;pointer-events:none}
+.foot{position:absolute;left:0;right:0;bottom:0;height:5.48%;display:flex;align-items:center;justify-content:space-between;padding:0 3.2cqw;font-size:2.7cqw;color:#e9d9a6;letter-spacing:.04em}
+.foot .wa,.btn{background:#25d366;color:#fff;text-decoration:none;font-weight:700;border-radius:99px;font-family:Arial,Helvetica,sans-serif}
+.foot .wa{font-size:2.5cqw;padding:1.3cqw 3.4cqw;white-space:nowrap}
+.sheet{position:absolute;inset:0;background:linear-gradient(160deg,#fbf4e6,#f1e2c4);color:#3a0f2e;padding:9cqw 8cqw;display:flex;flex-direction:column}
+.sheet.dark{background:linear-gradient(160deg,#4a1440,#240a1f);color:#fbf4e6}
+.sheet h1{font-size:8.2cqw;line-height:1.1;font-weight:400;letter-spacing:.02em}
+.sheet h2{font-size:6.2cqw;font-weight:400;margin-bottom:5cqw}
+.sheet p{font-size:3.6cqw;line-height:1.55;margin-top:3.5cqw}
+.gold{color:#c9a24b}
+.rule{width:18cqw;height:.7cqw;background:#c9a24b;margin:4cqw 0}
+.center{align-items:center;justify-content:center;text-align:center}
+.btn{display:inline-block;font-size:4.2cqw;padding:3cqw 7cqw;margin-top:7cqw;box-shadow:0 1cqw 3cqw rgba(0,0,0,.35)}
+.toc a,.toc div{display:flex;align-items:baseline;gap:2cqw;font-size:3.9cqw;padding:2.1cqw 0;color:inherit;text-decoration:none;border-bottom:.25cqw dotted rgba(58,15,46,.35)}
+.toc a *{pointer-events:none}
+.toc .t{flex:1}.toc .n{font-style:italic;opacity:.75;font-size:3.2cqw}.toc .p{min-width:9cqw;text-align:right;font-weight:700}
+.big{font-size:15cqw;line-height:1}
+.small{font-size:2.9cqw;opacity:.8}
+.cover{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 38%,#6a1f5c 0%,#3a0f32 55%,#1c0618 100%);color:#fbf4e6;text-align:center;overflow:hidden}
+.cv-frame{position:absolute;inset:3.2cqw;border:.35cqw solid #c9a24b;border-radius:1.5cqw;opacity:.85}
+.cv-frame:after{content:"";position:absolute;inset:1.2cqw;border:.15cqw solid rgba(201,162,75,.45);border-radius:1cqw}
+.cv-top{position:absolute;top:7cqw;left:9cqw;right:9cqw;display:flex;justify-content:space-between;align-items:center;font-family:Arial,sans-serif}
+.cv-mono{width:10cqw;height:10cqw;border:.4cqw solid #c9a24b;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#c9a24b;font:italic 4.4cqw Georgia,serif;letter-spacing:-.2cqw}
+.cv-edition{font-size:2.5cqw;letter-spacing:.28em;text-transform:uppercase;color:#e9d9a6}
+.cv-title{position:absolute;top:13.5cqw;left:0;right:0}
+.cv-pre{font:italic 4.4cqw Georgia,serif;color:#e9d9a6;letter-spacing:.2em}
+.cv-title h1{font-size:13.5cqw;line-height:.92;font-weight:400;letter-spacing:.04em;text-transform:uppercase;background:linear-gradient(180deg,#f6e3a3,#c9a24b 55%,#a37a2b);-webkit-background-clip:text;background-clip:text;color:transparent;margin-top:1.2cqw}
+.cv-clo{font-size:3.6cqw;letter-spacing:.9em;margin:1.6cqw 0 0 .9em;color:#fbf4e6}
+.cv-arches{position:absolute;left:8cqw;right:8cqw;top:53cqw;height:50cqw;display:flex;justify-content:center;align-items:flex-end;gap:2.5cqw}
+.arch{overflow:hidden;border:.6cqw solid #c9a24b;background:#2a0a24;box-shadow:0 2cqw 5cqw rgba(0,0,0,.5)}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.a1,.a3{width:21cqw;height:39cqw;border-radius:10.5cqw 10.5cqw 1cqw 1cqw}
+.a2{width:27cqw;height:50cqw;border-radius:13.5cqw 13.5cqw 1cqw 1cqw}
+.cv-tag{position:absolute;top:105.5cqw;left:0;right:0;font:italic 4.8cqw Georgia,serif;color:#f6e3a3}
+.cv-sub{position:absolute;top:112.5cqw;left:0;right:0;font:2.5cqw Arial,sans-serif;letter-spacing:.2em;color:#e9d9a6}
+.cv-cta{position:absolute;top:117cqw;left:0;right:0;font:2.6cqw Arial,sans-serif;opacity:.7;letter-spacing:.06em}
+.cv-wa{position:absolute;left:50%;transform:translateX(-50%);bottom:5cqw;background:#25d366;color:#fff;text-decoration:none;font:700 2.9cqw Arial,sans-serif;padding:2cqw 6cqw;border-radius:99px;white-space:nowrap;box-shadow:0 1cqw 3cqw rgba(0,0,0,.4)}
+#bar{position:fixed;left:0;right:0;bottom:0;height:62px;display:flex;align-items:center;justify-content:center;gap:10px;background:rgba(20,5,17,.92);border-top:1px solid #5a2150;font-family:Arial,Helvetica,sans-serif;padding:0 8px}
+#bar button,#bar a{border:0;border-radius:99px;padding:10px 16px;font-size:14px;font-weight:700;cursor:pointer;text-decoration:none;white-space:nowrap}
+#bar button{background:#c9a24b;color:#2a0a24}
+#bar a{background:#25d366;color:#fff}
+#bar #ct{font-size:14px;color:#e9d9a6;min-width:92px;text-align:center}
+#hint{position:fixed;left:50%;top:14px;transform:translateX(-50%);background:rgba(0,0,0,.6);color:#fff;font:13px Arial,sans-serif;padding:8px 16px;border-radius:99px;transition:opacity 1s;pointer-events:none;z-index:5}
+@media (max-width:480px){#bar{gap:5px;padding:0 4px}#bar button,#bar a{padding:9px 10px;font-size:12px}#bar #ct{min-width:52px;font-size:12px}}
+</style></head><body>
+<div id="hint">Swipe or tap the page edges to turn pages</div>
+<div id="stage"><div id="book">
+<div class="page" data-density="hard"><div class="cover">
+  <div class="cv-frame"></div>
+  <div class="cv-top"><span class="cv-mono">RR</span><span class="cv-edition">Free preview &middot; Vol. 1</span></div>
+  <div class="cv-title"><div class="cv-pre">The</div><h1>Rapture<br>Ready</h1><div class="cv-clo">CLOTHING</div></div>
+  <div class="cv-arches">
+    <div class="arch a1"><img src="img/cv_a.webp" alt=""></div>
+    <div class="arch a2"><img src="img/cv_b.webp" alt=""></div>
+    <div class="arch a3"><img src="img/cv_c.webp" alt=""></div>
+  </div>
+  <div class="cv-tag">Modest. Elegant. Purposeful.</div>
+  <div class="cv-sub">THE CATALOGUE &nbsp;&bull;&nbsp; 254 DESIGNS &nbsp;&bull;&nbsp; 9 COLLECTIONS</div>
+  <div class="cv-cta">Swipe or tap to open &rarr;</div>
+  <a class="cv-wa" href="https://wa.me/2348034287731?text=Hello%20Rapture%20Ready%20Clothing%2C%20I%20saw%20your%20catalogue." target="_blank" rel="noopener">Chat on WhatsApp &middot; 08034287731</a>
+</div></div>
+<div class="page"><div class="sheet "><div class="gold small" style="letter-spacing:.3em">WELCOME TO</div><h1 style="margin-top:3cqw">Rapture Ready Clothing</h1><div class="rule"></div><div style="font-size:4.4cqw;font-style:italic">Look Modest. Dress Decently. Be Rapture Ready.</div><p>You are looking at a <b>free preview</b> with a few designs from every collection. The full catalogue has <b>254 designs</b>.</p><p>To get the full catalogue, tap the green WhatsApp button. We will tell you everything there.</p><p style="margin-top:auto" class="small">Swipe, tap the page edges, or use the arrows below to turn pages.</p></div></div>
+<div class="page"><div class="sheet "><h2>Inside the catalogue</h2><div class="toc"><div><span class="t">Godly Gowns</span><span class="n">44 designs</span><span class="p">&#10022;</span></div><div><span class="t">Ankara and Print Collection</span><span class="n">40 designs</span><span class="p">&#10022;</span></div><div><span class="t">Office and Church Wear</span><span class="n">50 designs</span><span class="p">&#10022;</span></div><div><span class="t">Daughters of Zion</span><span class="n">10 designs</span><span class="p">&#10022;</span></div><div><span class="t">Godly Wears on Campus</span><span class="n">14 designs</span><span class="p">&#10022;</span></div><div><span class="t">Mother and Daughter</span><span class="n">19 designs</span><span class="p">&#10022;</span></div><div><span class="t">Kiddies Collection</span><span class="n">25 designs</span><span class="p">&#10022;</span></div><div><span class="t">Headwear and Turbans</span><span class="n">45 designs</span><span class="p">&#10022;</span></div><div><span class="t">Male Wears and Family</span><span class="n">7 designs</span><span class="p">&#10022;</span></div></div><p class="small" style="margin-top:auto">This preview shows a few designs from each collection. The full catalogue has all 254.</p></div></div>
+<div class="page"><img data-src="img/p003.webp" alt=""><div class="foot"><span>Rapture Ready Clothing</span><a class="wa" href="https://wa.me/2348034287731?text=Hello%20Rapture%20Ready%20Clothing%2C%20I%20saw%20your%20catalogue%20and%20I%27d%20like%20to%20know%20more." target="_blank" rel="noopener">Chat on WhatsApp</a></div></div>
+<div class="page"><img data-src="img/p016.webp" alt=""><div class="foot"><span>Godly Gowns · Design 7</span><a class="wa" href="https://wa.me/2348034287731?text=Hello%20Rapture%20Ready%20Clothing%2C%20I%27m%20interested%20in%20design%207%20%28Godly%20Gowns%29%20from%20your%20catalogue." target="_blank" rel="noopener">Ask on WhatsApp</a></div></div>
+<div class="page"><img data-src="img/p100.webp" alt=""><div class="foot"><span>Ankara and Print Collection · Design 71</span><a class="wa" href="https://wa.me/2348034287731?text=Hello%20Rapture%20Ready%20Clothing%2C%20I%27m%20interested%20in%20design%2071%20%28Ankara%20and%20Print%20Collection%29%20from%20your%20catalogue." target="_blank" rel="noopener">Ask on WhatsApp</a></div></div>
+<div class="page"><img data-src="img/p107.webp" alt=""><div class="foot"><span>Office and Church Wear · Design 96</span><a class="wa" href="https://wa.me/2348034287731?text=Hello%20Rapture%20Ready%20Clothing%2C%20I%27m%20interested%20in%20design%2096%20%28Office%20and%20Church%20Wear%29%20from%20your%20catalogue." target="_blank" rel="noopener">Ask on WhatsApp</a></div></div>
+<div class="page"><img data-src="img/p024.webp" alt=""><div class="foot"><span>Daughters of Zion · Design 135</span><a class="wa" href="https://wa.me/2348034287731?text=Hello%20Rapture%20Ready%20Clothing%2C%20I%27m%20interested%20in%20design%20135%20%28Daughters%20of%20Zion%29%20from%20your%20catalogue." target="_blank" rel="noopener">Ask on WhatsApp</a></div></div>
+<div class="page"><img data-src="img/p185.webp" alt=""><div class="foot"><span>Godly Wears on Campus · Design 149</span><a class="wa" href="https://wa.me/2348034287731?text=Hello%20Rapture%20Ready%20Clothing%2C%20I%27m%20interested%20in%20design%20149%20%28Godly%20Wears%20on%20Campus%29%20from%20your%20catalogue." target="_blank" rel="noopener">Ask on WhatsApp</a></div></div>
+<div class="page"><img data-src="img/p150.webp" alt=""><div class="foot"><span>Mother and Daughter · Design 166</span><a class="wa" href="https://wa.me/2348034287731?text=Hello%20Rapture%20Ready%20Clothing%2C%20I%27m%20interested%20in%20design%20166%20%28Mother%20and%20Daughter%29%20from%20your%20catalogue." target="_blank" rel="noopener">Ask on WhatsApp</a></div></div>
+<div class="page"><img data-src="img/p162.webp" alt=""><div class="foot"><span>Kiddies Collection · Design 181</span><a class="wa" href="https://wa.me/2348034287731?text=Hello%20Rapture%20Ready%20Clothing%2C%20I%27m%20interested%20in%20design%20181%20%28Kiddies%20Collection%29%20from%20your%20catalogue." target="_blank" rel="noopener">Ask on WhatsApp</a></div></div>
+<div class="page"><img data-src="img/p215.webp" alt=""><div class="foot"><span>Headwear and Turbans · Design 239</span><a class="wa" href="https://wa.me/2348034287731?text=Hello%20Rapture%20Ready%20Clothing%2C%20I%27m%20interested%20in%20design%20239%20%28Headwear%20and%20Turbans%29%20from%20your%20catalogue." target="_blank" rel="noopener">Ask on WhatsApp</a></div></div>
+<div class="page"><img data-src="img/p258.webp" alt=""><div class="foot"><span>Male Wears and Family · Design 253</span><a class="wa" href="https://wa.me/2348034287731?text=Hello%20Rapture%20Ready%20Clothing%2C%20I%27m%20interested%20in%20design%20253%20%28Male%20Wears%20and%20Family%29%20from%20your%20catalogue." target="_blank" rel="noopener">Ask on WhatsApp</a></div></div>
+<div class="page"><img data-src="img/p098.webp" alt=""><div class="foot"><span>Male Wears and Family · Design 249</span><a class="wa" href="https://wa.me/2348034287731?text=Hello%20Rapture%20Ready%20Clothing%2C%20I%27m%20interested%20in%20design%20249%20%28Male%20Wears%20and%20Family%29%20from%20your%20catalogue." target="_blank" rel="noopener">Ask on WhatsApp</a></div></div>
+<div class="page"><img data-src="img/teaser.webp" alt=""><div class="sheet dark center" style="background:rgba(24,5,20,.72)"><div class="gold small" style="letter-spacing:.3em">STILL TO SEE</div><div class="big gold" style="margin-top:3cqw">244+</div><h2 style="margin:3cqw 0 0">more designs in the full catalogue</h2><p>Gowns, prints, office wear, campus wear, mother and daughter, kiddies, headwear and menswear.</p></div></div>
+<div class="page" data-density="hard"><div class="sheet dark center"><div class="gold small" style="letter-spacing:.3em">THE FULL CATALOGUE</div><h1 style="margin-top:4cqw">See all 254 designs</h1><div class="rule"></div><p style="font-size:4.2cqw">Message us on WhatsApp to get the full catalogue. Price and payment details are shared there.</p><a class="btn" href="https://wa.me/2348034287731?text=Hello%20Rapture%20Ready%20Clothing%2C%20I%20saw%20the%20catalogue%20preview%20and%20I%27d%20like%20to%20get%20the%20full%20catalogue." target="_blank" rel="noopener">Get the full catalogue on WhatsApp</a><p class="small" style="margin-top:6cqw">08034287731 · Rapture Ready Clothing</p></div></div>
+</div></div>
+<div id="bar"><button id="prev">&#9664; Back</button><span id="ct"></span><button id="next">Next &#9654;</button>
+<button id="tocbtn">Contents</button><a href="https://wa.me/2348034287731?text=Hello%20Rapture%20Ready%20Clothing%2C%20I%20saw%20your%20catalogue%20preview%20and%20I%27d%20like%20the%20full%20catalogue." target="_blank" rel="noopener">WhatsApp</a></div>
+<script src="page-flip.browser.js"></script>
+<script>var TOC_INDEX=2;
+(function(){
+  var pages=[].slice.call(document.querySelectorAll('#book .page'));
+  var N=pages.length;
+  var pf=new St.PageFlip(document.getElementById('book'),{
+    width:500,height:667,size:'stretch',minWidth:240,maxWidth:760,minHeight:320,maxHeight:1013,
+    maxShadowOpacity:.45,showCover:true,mobileScrollSupport:false,usePortrait:true,
+    startPage:0,flippingTime:700,swipeDistance:25,clickEventForward:true,useMouseEvents:true
+  });
+  pf.loadFromHTML(pages);
+  function load(i){
+    for(var k=Math.max(0,i-3);k<=Math.min(N-1,i+7);k++){
+      var im=pages[k].querySelector('img[data-src]');
+      if(im){im.src=im.getAttribute('data-src');im.removeAttribute('data-src');}
+    }
+  }
+  var ct=document.getElementById('ct');
+  function upd(){var i=pf.getCurrentPageIndex();load(i);ct.textContent=(window.innerWidth<480?'':'Page ')+(i+1)+' / '+N;}
+  pf.on('flip',upd);pf.on('init',upd);upd();
+  document.getElementById('prev').onclick=function(){pf.flipPrev();};
+  document.getElementById('next').onclick=function(){pf.flipNext();};
+  var toc=document.getElementById('tocbtn');
+  if(toc)toc.onclick=function(){pf.flip(TOC_INDEX);};
+  document.addEventListener('keydown',function(e){
+    if(e.key==='ArrowRight')pf.flipNext();else if(e.key==='ArrowLeft')pf.flipPrev();});
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('[data-goto]');
+    if(a){e.preventDefault();var now=Date.now();if(now-(window.__lastGo||0)<1500)return;window.__lastGo=now;pf.flip(parseInt(a.getAttribute('data-goto'),10));}
+  });
+  var h=document.getElementById('hint');
+  setTimeout(function(){h.style.opacity=0;},4500);
+  window.__pf=pf;
+})();
+</script>
+</body></html>
